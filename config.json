@@ -1,0 +1,9 @@
+{
+  "meituan_cookie": "YOUR_MEITUAN_COOKIE_HERE",
+  "survey_id": "YOUR_SURVEY_ID_HERE",
+  "check_interval_seconds": 300,
+  "notify": {
+    "type": "console",
+    "webhook_url": ""
+  }
+}
